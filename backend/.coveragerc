@@ -1,0 +1,9 @@
+[run]
+source = app
+concurrency = greenlet, thread
+omit =
+    app/seeds/perf_seed.py
+    app/jobs/expiry_job.py
+
+[report]
+show_missing = true
